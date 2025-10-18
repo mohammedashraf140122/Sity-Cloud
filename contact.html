@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تواصل معنا - Sity Cloud</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="enhancements.css">
+    <link rel="stylesheet" href="color-enhancements.css">
+</head>
+<body>
+    <!-- Header -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-white fixed-top shadow-sm">
+        <div class="container">
+            <a class="navbar-brand fw-bold text-primary" href="index.html">
+                <i class="fas fa-cloud me-2"></i>Sity Cloud
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav me-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">الرئيسية</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">من نحن</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="why-us.html">لماذا نحن</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="contact.html">تواصل معنا</a>
+                    </li>
+                </ul>
+                <div class="d-flex">
+                    <a href="#" class="btn btn-outline-primary me-2">تسجيل الدخول</a>
+                    <a href="#" class="btn btn-primary">ابدأ الآن</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="contact-hero py-5">
+        <div class="container">
+            <div class="row align-items-center min-vh-100">
+                <div class="col-lg-6">
+                    <h1 class="display-4 fw-bold text-dark mb-4">
+                        يسعدنا <span class="text-primary">تواصلك</span> معنا!
+                    </h1>
+                    <p class="lead text-muted mb-4">
+                        سواء كنت تبحث عن استفسار، دعم فني، أو ترغب في شراكة — نحن هنا لمساعدتك. 
+                        فريقنا متاح على مدار الساعة لخدمتك بأفضل ما لدينا.
+                    </p>
+                    <div class="contact-highlights">
+                        <div class="highlight-item">
+                            <i class="fas fa-clock text-primary me-2"></i>
+                            <span>متاحون 24/7</span>
+                        </div>
+                        <div class="highlight-item">
+                            <i class="fas fa-reply text-primary me-2"></i>
+                            <span>استجابة سريعة</span>
+                        </div>
+                        <div class="highlight-item">
+                            <i class="fas fa-heart text-primary me-2"></i>
+                            <span>خدمة متميزة</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="contact-illustration">
+                        <div class="contact-icons">
+                            <div class="contact-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div class="contact-icon">
+                                <i class="fas fa-phone"></i>
+                            </div>
+                            <div class="contact-icon">
+                                <i class="fas fa-comments"></i>
+                            </div>
+                            <div class="contact-icon">
+                                <i class="fas fa-video"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Form Section -->
+    <section class="contact-form-section py-5 bg-light">
+        <div class="container">
+            <div class="row g-5">
+                <div class="col-lg-8">
+                    <div class="contact-form-card">
+                        <div class="text-center mb-5">
+                            <h2 class="display-6 fw-bold text-dark mb-3">أرسل لنا رسالة</h2>
+                            <p class="lead text-muted">سنرد عليك في أقرب وقت ممكن</p>
+                        </div>
+                        <form id="contactForm" class="contact-form">
+                            <div class="row g-4">
+                                <div class="col-md-6">
+                                    <div class="form-group">
+                                        <label for="fullName" class="form-label fw-bold">الاسم الكامل *</label>
+                                        <input type="text" class="form-control" id="fullName" name="fullName" required>
+                                    </div>
+                                </div>
+                                <div class="col-md-6">
+                                    <div class="form-group">
+                                        <label for="email" class="form-label fw-bold">البريد الإلكتروني *</label>
+                                        <input type="email" class="form-control" id="email" name="email" required>
+                                    </div>
+                                </div>
+                                <div class="col-md-6">
+                                    <div class="form-group">
+                                        <label for="phone" class="form-label fw-bold">رقم الهاتف</label>
+                                        <input type="tel" class="form-control" id="phone" name="phone">
+                                    </div>
+                                </div>
+                                <div class="col-md-6">
+                                    <div class="form-group">
+                                        <label for="subject" class="form-label fw-bold">نوع الاستفسار</label>
+                                        <select class="form-select" id="subject" name="subject">
+                                            <option value="">اختر نوع الاستفسار</option>
+                                            <option value="general">استفسار عام</option>
+                                            <option value="support">دعم فني</option>
+                                            <option value="sales">مبيعات</option>
+                                            <option value="partnership">شراكة</option>
+                                            <option value="other">أخرى</option>
+                                        </select>
+                                    </div>
+                                </div>
+                                <div class="col-12">
+                                    <div class="form-group">
+                                        <label for="message" class="form-label fw-bold">الرسالة *</label>
+                                        <textarea class="form-control" id="message" name="message" rows="6" required placeholder="اكتب رسالتك هنا..."></textarea>
+                                    </div>
+                                </div>
+                                <div class="col-12">
+                                    <div class="form-check">
+                                        <input class="form-check-input" type="checkbox" id="privacy" name="privacy" required>
+                                        <label class="form-check-label" for="privacy">
+                                            أوافق على <a href="#" class="text-primary">سياسة الخصوصية</a> و <a href="#" class="text-primary">شروط الاستخدام</a>
+                                        </label>
+                                    </div>
+                                </div>
+                                <div class="col-12 text-center">
+                                    <button type="submit" class="btn btn-primary btn-lg px-5">
+                                        <i class="fas fa-paper-plane me-2"></i>أرسل الآن
+                                    </button>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <div class="contact-info-card">
+                        <h3 class="fw-bold mb-4">معلومات التواصل</h3>
+                        
+                        <div class="contact-item mb-4">
+                            <div class="contact-item-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div class="contact-item-content">
+                                <h6 class="fw-bold mb-1">البريد الإلكتروني</h6>
+                                <p class="text-muted mb-0">support@sity.cloud</p>
+                                <small class="text-muted">للاستفسارات العامة والدعم الفني</small>
+                            </div>
+                        </div>
+
+                        <div class="contact-item mb-4">
+                            <div class="contact-item-icon">
+                                <i class="fas fa-phone"></i>
+                            </div>
+                            <div class="contact-item-content">
+                                <h6 class="fw-bold mb-1">رقم الهاتف</h6>
+                                <p class="text-muted mb-0">+966 50 123 4567</p>
+                                <small class="text-muted">متاح من 8 صباحاً إلى 10 مساءً</small>
+                            </div>
+                        </div>
+
+                        <div class="contact-item mb-4">
+                            <div class="contact-item-icon">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div class="contact-item-content">
+                                <h6 class="fw-bold mb-1">العنوان</h6>
+                                <p class="text-muted mb-0">الرياض، المملكة العربية السعودية</p>
+                                <small class="text-muted">شارع الملك فهد، حي العليا</small>
+                            </div>
+                        </div>
+
+                        <div class="contact-item mb-4">
+                            <div class="contact-item-icon">
+                                <i class="fas fa-clock"></i>
+                            </div>
+                            <div class="contact-item-content">
+                                <h6 class="fw-bold mb-1">ساعات العمل</h6>
+                                <p class="text-muted mb-0">الأحد - الخميس: 8:00 - 18:00</p>
+                                <small class="text-muted">الجمعة - السبت: 10:00 - 16:00</small>
+                            </div>
+                        </div>
+
+                        <div class="social-links mt-4">
+                            <h6 class="fw-bold mb-3">تابعنا على</h6>
+                            <div class="d-flex gap-3">
+                                <a href="#" class="social-link">
+                                    <i class="fab fa-facebook-f"></i>
+                                </a>
+                                <a href="#" class="social-link">
+                                    <i class="fab fa-twitter"></i>
+                                </a>
+                                <a href="#" class="social-link">
+                                    <i class="fab fa-linkedin-in"></i>
+                                </a>
+                                <a href="#" class="social-link">
+                                    <i class="fab fa-instagram"></i>
+                                </a>
+                                <a href="#" class="social-link">
+                                    <i class="fab fa-youtube"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq-section py-5">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="display-5 fw-bold text-dark mb-3">الأسئلة الشائعة</h2>
+                <p class="lead text-muted">إجابات على أكثر الأسئلة شيوعاً</p>
+            </div>
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <div class="accordion" id="faqAccordion">
+                        <div class="accordion-item">
+                            <h2 class="accordion-header" id="faq1">
+                                <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapse1">
+                                    كيف يمكنني البدء في إنشاء موقعي؟
+                                </button>
+                            </h2>
+                            <div id="collapse1" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    يمكنك البدء بسهولة من خلال التسجيل في منصتنا، ثم اختيار قالب مناسب لموقعك، وتخصيصه حسب احتياجاتك. العملية بسيطة ولا تتطلب أي خبرة برمجية.
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h2 class="accordion-header" id="faq2">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse2">
+                                    ما هي تكلفة استخدام المنصة؟
+                                </button>
+                            </h2>
+                            <div id="collapse2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    نقدم خطط متنوعة تناسب جميع الميزانيات، بدءاً من الخطة المجانية وحتى الخطط المتقدمة. يمكنك البدء مجاناً وترقية خطتك لاحقاً حسب احتياجاتك.
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h2 class="accordion-header" id="faq3">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse3">
+                                    هل أحتاج لخبرة برمجية لاستخدام المنصة؟
+                                </button>
+                            </h2>
+                            <div id="collapse3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    لا، منصتنا مصممة لتناسب الجميع. واجهة السحب والإفلات تجعل إنشاء المواقع سهلاً وممتعاً، حتى للمبتدئين تماماً.
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h2 class="accordion-header" id="faq4">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse4">
+                                    كيف يمكنني الحصول على الدعم الفني؟
+                                </button>
+                            </h2>
+                            <div id="collapse4" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    نوفر دعم فني على مدار الساعة عبر البريد الإلكتروني والدردشة المباشرة. كما يمكنك الوصول إلى مركز المساعدة الذي يحتوي على دروس مفصلة وأسئلة شائعة.
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h2 class="accordion-header" id="faq5">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse5">
+                                    هل يمكنني تخصيص موقعي بالكامل؟
+                                </button>
+                            </h2>
+                            <div id="collapse5" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    نعم، يمكنك تخصيص كل شيء في موقعك من الألوان والخطوط إلى التخطيط والمحتوى. نوفر أدوات تخصيص متقدمة تتيح لك إنشاء موقع فريد يناسب هويتك التجارية.
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Map Section -->
+    <section class="map-section py-5 bg-light">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="display-5 fw-bold text-dark mb-3">موقعنا</h2>
+                <p class="lead text-muted">زورنا في مكتبنا الرئيسي</p>
+            </div>
+            <div class="row justify-content-center">
+                <div class="col-lg-10">
+                    <div class="map-container">
+                        <div class="map-placeholder">
+                            <i class="fas fa-map-marker-alt text-primary mb-3"></i>
+                            <h5 class="fw-bold">الرياض، المملكة العربية السعودية</h5>
+                            <p class="text-muted">شارع الملك فهد، حي العليا</p>
+                            <a href="https://maps.google.com" target="_blank" class="btn btn-outline-primary">
+                                <i class="fas fa-external-link-alt me-2"></i>فتح في خرائط جوجل
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section py-5">
+        <div class="container">
+            <div class="row justify-content-center text-center">
+                <div class="col-lg-8">
+                    <h2 class="display-5 fw-bold text-white mb-4">
+                        مستعد لبدء رحلتك الرقمية؟
+                    </h2>
+                    <p class="lead text-white-50 mb-4">
+                        انضم إلى آلاف العملاء الذين اختاروا Sity Cloud لبناء مواقعهم الإلكترونية
+                    </p>
+                    <a href="#" class="btn btn-light btn-lg px-5">
+                        <i class="fas fa-rocket me-2"></i>ابدأ الآن مجاناً
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer bg-dark text-white py-5">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-4">
+                    <h5 class="fw-bold mb-3">
+                        <i class="fas fa-cloud me-2"></i>Sity Cloud
+                    </h5>
+                    <p class="text-muted">منصة عربية متخصصة في تمكين الأفراد والشركات من إنشاء مواقعهم الإلكترونية بسهولة.</p>
+                    <div class="social-links">
+                        <a href="#" class="text-white me-3"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="text-white me-3"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="text-white me-3"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" class="text-white"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-6">
+                    <h6 class="fw-bold mb-3">الخدمات</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="#" class="text-muted text-decoration-none">إنشاء المواقع</a></li>
+                        <li><a href="#" class="text-muted text-decoration-none">الاستضافة</a></li>
+                        <li><a href="#" class="text-muted text-decoration-none">الدعم الفني</a></li>
+                        <li><a href="#" class="text-muted text-decoration-none">التدريب</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-2 col-md-6">
+                    <h6 class="fw-bold mb-3">الشركة</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="about.html" class="text-muted text-decoration-none">من نحن</a></li>
+                        <li><a href="why-us.html" class="text-muted text-decoration-none">لماذا نحن</a></li>
+                        <li><a href="contact.html" class="text-muted text-decoration-none">تواصل معنا</a></li>
+                        <li><a href="#" class="text-muted text-decoration-none">الوظائف</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-4">
+                    <h6 class="fw-bold mb-3">تواصل معنا</h6>
+                    <div class="contact-info">
+                        <p class="text-muted mb-2">
+                            <i class="fas fa-envelope me-2"></i>support@sity.cloud
+                        </p>
+                        <p class="text-muted mb-2">
+                            <i class="fas fa-phone me-2"></i>+966 50 123 4567
+                        </p>
+                        <p class="text-muted">
+                            <i class="fas fa-map-marker-alt me-2"></i>الرياض، المملكة العربية السعودية
+                        </p>
+                    </div>
+                </div>
+            </div>
+            <hr class="my-4">
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <p class="text-muted mb-0">&copy; 2025 Mohammed Ashraf Mohammed. جميع الحقوق محفوظة.</p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <a href="#" class="text-muted text-decoration-none me-3">سياسة الخصوصية</a>
+                    <a href="#" class="text-muted text-decoration-none">شروط الاستخدام</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
